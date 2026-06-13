@@ -868,4 +868,4 @@ UIS.InputBegan:Connect(function(inp, gpe)
     end
 end)
 
-print("Raz anti batloaded!
+print("Raz anti bat loaded")
