@@ -1,5 +1,3 @@
--- GreenDuels
--- LEAKED BY PR1MEJH4Y AND XX
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local TweenService = game:GetService("TweenService")
@@ -312,7 +310,7 @@ end
 --  GUI Creation (transparent background + bold watermark)
 -- ----------------------------------------------------------------
 local gui = Instance.new("ScreenGui")
-gui.Name = "GreenDuels"
+gui.Name = "RazAntiBat"
 gui.ResetOnSpawn = false
 pcall(function()
     gui.Parent = game:GetService("CoreGui")
@@ -373,7 +371,7 @@ local watermarkShadow = Instance.new("TextLabel", watermarkContainer)
 watermarkShadow.Size = watermark.Size
 watermarkShadow.Position = UDim2.new(-0.3, 1, 0.2, 1)
 watermarkShadow.BackgroundTransparency = 1
-watermarkShadow.Text = "GREEN DUELS"
+watermarkShadow.Text = "RAZ ANTI BAT"
 watermarkShadow.TextColor3 = Color3.fromRGB(0, 0, 0)
 watermarkShadow.TextTransparency = 0.4
 watermarkShadow.Font = watermark.Font
@@ -388,7 +386,7 @@ local watermark2 = Instance.new("TextLabel", watermarkContainer)
 watermark2.Size = UDim2.new(0.9, 0, 0.15, 0)
 watermark2.Position = UDim2.new(0.05, 0, 0.82, 0)
 watermark2.BackgroundTransparency = 1
-watermark2.Text = "⚔️ RAZ ANTI BAT ⚔️"
+watermark2.Text = "RAZ IS THE GOAT"
 watermark2.TextColor3 = C.watermark
 watermark2.TextTransparency = 0.35
 watermark2.Font = Enum.Font.GothamBold
@@ -425,7 +423,7 @@ local title = Instance.new("TextLabel", mainOuter)
 title.Size = UDim2.new(1, -16, 0, 26)
 title.Position = UDim2.new(0, 8, 0, 0)
 title.BackgroundTransparency = 1
-title.Text = "RAZ ANTI BAT"
+title.Text = "Raz Anti Bat"
 title.TextColor3 = C.text
 title.Font = Enum.Font.GothamBlack
 title.TextSize = 10
@@ -868,4 +866,4 @@ UIS.InputBegan:Connect(function(inp, gpe)
     end
 end)
 
-print("Raz anti bat loaded")
+print("GreenDuels loaded – Transparent background with bold 'GREEN DUELS' watermark!")
